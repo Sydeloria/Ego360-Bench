@@ -8,33 +8,43 @@
 <link rel="stylesheet" href="site.css"><script defer src="sphere.js"></script><script defer src="challenge.js"></script>
 </head>
 <body id="top">
-<div class="sky">
+<div class="sky"><canvas id="stars" aria-hidden="true"></canvas>
 <header><nav class="wrap"><a class="brand" href="#top"><img src="media/mark.png" width="44" height="39" alt="">Ego360-Bench</a>
 <div class="links"><a href="#explore">Explorer</a><a href="#challenge">Challenge</a><a href="#team">Team</a></div>
 <a class="git" href="https://github.com/Sydeloria/Ego360-Bench"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.2.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.8 0-.8 0-.8 1.2.1 1.9 1.3 1.9 1.3 1 1.9 2.8 1.4 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.4 1.3-3.2-.2-.3-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.5 4.9 18.5 5.2 18.5 5.2c.7 1.6.3 2.9.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.2c0 .4.2.7.8.6A11.7 11.7 0 0 0 12 .6"/></svg>GitHub ↗</a></nav></header>
 <main class="wrap" id="explore">
 <div class="intro"><h1>Ego360-Bench</h1>
 <h2>From Tunnel Vision to All-Around<br> First‑Person Video Understanding</h2>
-<p>What does a forward-facing camera miss? Explore the same moment from every direction, then put your spatial reasoning to the test.</p>
-<div class="actions"><a class="primary" href="#challenge">Try the challenge <span>→</span></a><button id="reveal">Find the wok <span>◎</span></button></div>
+<p>Explore a single moment from every angle. Discover what a forward-facing camera leaves unseen.</p>
+<div class="actions"><a class="primary" href="#challenge"><svg width="14" height="16" viewBox="0 0 14 16" fill="currentColor"><path d="M1 1L13 8 1 15Z"/></svg> Start challenge</a><button id="reveal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/><circle cx="12" cy="12" r="2"/><path d="M12 1v5m0 12v5M1 12h5m12 0h5"/></svg> Find the wok</button></div>
 </div>
 <div id="viewer">
 <div class="stage" id="stage">
 <svg class="orbit" viewBox="0 0 640 520" fill="none" aria-hidden="true">
-<g stroke="#6285c6"><circle cx="320" cy="260" r="249" stroke-opacity=".21"/><circle cx="320" cy="260" r="235" stroke-width="7" stroke-dasharray="1 7.2" stroke-opacity=".45"/>
-<ellipse cx="320" cy="260" rx="319" ry="96" transform="rotate(-21 320 260)" stroke="#3969e5" stroke-width="1.4"/>
-<ellipse cx="320" cy="260" rx="296" ry="148" transform="rotate(32 320 260)" stroke-dasharray="4 6" opacity=".65"/></g>
-<g fill="#275ce5" stroke="white" stroke-width="3"><circle cx="31" cy="344" r="7"/><circle cx="607" cy="144" r="7"/><circle cx="413" cy="29" r="5"/></g></svg>
+<defs><linearGradient id="ion"><stop stop-color="#84ebff"/><stop offset=".5" stop-color="#859bff"/><stop offset="1" stop-color="#efaeff"/></linearGradient></defs>
+<g stroke="url(#ion)" transform="translate(320 260)">
+<circle r="249" opacity=".31"/><circle r="242" opacity=".66" stroke-width="7" stroke-dasharray="1 5.335"/>
+<circle r="242" stroke-width="15" stroke-dasharray="1 62.355"/><circle r="226" opacity=".48" stroke-dasharray="110 48 10 5"/>
+<g id="dial"><path d="M-8 -249h16l-8 10z" fill="white"/><circle r="249" stroke-width="2" stroke-dasharray="55 336.13"/></g>
+<g transform="rotate(-24)"><ellipse rx="339" ry="102"/><ellipse rx="354" ry="109" opacity=".45"/><ellipse rx="329" ry="94" opacity=".6" stroke-dasharray="3 5"/></g>
+</g></svg>
 <div class="world"><canvas id="pano" tabindex="0" aria-label="Panorama. Drag or use arrow keys to turn."></canvas></div>
-<svg class="orbit front" viewBox="0 0 640 520" fill="none" aria-hidden="true"><g transform="rotate(-21 320 260)"><path d="M1 260a319 96 0 0 0 638 0" stroke="#fff" opacity=".75" stroke-width="3"/><path d="M1 260a319 96 0 0 0 638 0" stroke="#3562ed" stroke-width="1.5"/><circle cx="187" cy="347" r="6" fill="#3562ed" stroke="white" stroke-width="2"/></g></svg>
-<button class="snap first" aria-label="Explore the sink panorama" data-scene="wash"><img alt="" src="media/wash.webp"></button>
-<button class="snap last" aria-label="Explore the basin panorama" data-scene="basin"><img alt="" src="media/basin.webp"></button>
+<svg class="orbit front" viewBox="0 0 640 520" fill="none" aria-hidden="true">
+<g transform="translate(320 260) rotate(-24)">
+<path d="M-339 0a339 102 0 0 0 678 0" stroke="url(#ion)" stroke-width="2"/>
+<path d="M-354 0a354 109 0 0 0 708 0" stroke="url(#ion)" opacity=".65"/>
+<path d="M-329 0a329 94 0 0 0 658 0" stroke="white" stroke-dasharray="1 6" opacity=".7"/>
+<g fill="white"><circle r="4" cx="-282" cy="56.6"/><circle r="3" cx="272" cy="61"/>
+<circle r="3.6"><animateMotion dur="12s" repeatCount="indefinite" path="M-339 0a339 102 0 0 0 678 0"/><animate attributeName="opacity" values="0;1;1;0" dur="12s" repeatCount="indefinite"/></circle></g>
+</g></svg>
 <output id="bearing"></output><button id="reset" aria-label="Reset panorama" title="Reset view">↺</button>
 </div>
 <div class="controls"><button id="spin" aria-label="Pause rotation">Ⅱ</button><div class="modes"><button aria-pressed="true">Sphere</button><button>Inside</button><button>Flat ERP</button></div>
 <button id="expand" aria-label="Toggle full screen"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 4H4v5m11-5h5v5m0 6v5h-5M4 15v5h5"/></svg></button></div>
 </div>
-</main></div>
+</main>
+<div class="deck wrap"><div class="scenes"><span>Scene</span><button class="snap" data-scene="cook" aria-label="Kitchen"><img src="media/cook.webp" alt=""></button><button class="snap first" data-scene="wash" aria-label="Washing fruit"><img src="media/wash.webp" alt=""></button><button class="snap last" data-scene="basin" aria-label="Fruit basin"><img src="media/basin.webp" alt=""></button></div><a href="#challenge" class="down">↓</a><span class="readout"><i></i><output id="angle"></output></span></div>
+</div><script src="space.js"></script>
 <section id="challenge" class="wrap">
 <div class="heading"><h2>Take the challenge</h2><span id="score" aria-live="polite"></span></div>
 <div class="tabs"></div>

@@ -31,7 +31,15 @@ if(gl){
  uv=vec2(.5+(atan(a.x,a.z)+y)/(2.*pi),.5-asin(clamp(a.y,-1.,1.))/pi);
  }
  vec3 rgb=texture2D(tex,vec2(fract(uv.x),uv.y)).rgb;
- if(m<.5)rgb=pow(rgb,vec3(.78));
+ if(m<.5){
+ float z=sqrt(max(0.,1.-dot(q,q)));
+ vec3 light=mix(vec3(.27,.78,1.),vec3(.74,.41,1.),q.x*.5+.5);
+ rgb=pow(rgb,vec3(.78));
+ float l=dot(rgb,vec3(.299,.587,.114));
+ rgb=mix(rgb,light*(l+.10),.35)+light*(.24*pow(1.-z,1.4));
+ rgb+=light*(1.2*pow(1.-z,4.)+.35*pow(1.-z,1.8))*2.;
+ rgb+=.065*light*step(.88,fract(uv.x*175.))*step(.75,fract(uv.y*88.));
+ }
  gl_FragColor=vec4(rgb*k,1.);
  }`);
  gl.linkProgram(prog);gl.useProgram(prog);
@@ -66,11 +74,13 @@ if(gl){
  };
 }
 function show(name){
- scene=name;let img=new Image();img.onload=()=>{if(scene===name)load(img)};img.src='media/'+name+'.webp';
- let other=['cook','wash','basin'].filter(s=>s!==scene);
- document.querySelectorAll('.snap').forEach((b,i)=>{b.dataset.scene=other[i];b.querySelector('img').src='media/'+other[i]+'.webp';b.setAttribute('aria-label','Explore '+({cook:'the wok',wash:'fruit washing',basin:'the basin'})[other[i]])});
+ scene=name;let img=new Image();img.onload=()=>{if(scene===name){
+ load(img);
+ if(!reduce)c.animate([{opacity:.5,filter:'brightness(1.5)'},{opacity:1,filter:'brightness(1)'}],{duration:480});
+ }};img.src='media/'+name+'.webp';
+ document.querySelectorAll('.snap').forEach(b=>b.setAttribute('aria-pressed',b.dataset.scene===scene));
 }
-function auto(on){run=on;spin.textContent=on?'Ⅱ':'▶';spin.setAttribute('aria-label',on?'Pause rotation':'Start rotation');dirty=true}
+function auto(on){run=on;const orbit=$(".front");if(on)orbit.unpauseAnimations();else orbit.pauseAnimations();spin.textContent=on?'Ⅱ':'▶';spin.setAttribute('aria-label',on?'Pause rotation':'Start rotation');dirty=true}
 function stop(){auto(false);tour=0}
 function change(n){
  mode=n;tour=0;v.classList.toggle('flat',!!n);tabs.forEach((b,i)=>b.setAttribute('aria-pressed',i===n));dirty=true;
@@ -111,6 +121,9 @@ function frame(now){
  }
  if(run)yaw+=.00013*Math.min(80,now-last);
  $('#bearing').textContent=mode===1?Math.round(fov)+'° field of view   ·   '+Math.abs(Math.round(Math.atan2(Math.sin(yaw),Math.cos(yaw))*180/Math.PI))+'° '+(Math.sin(yaw)<0?'left':'right'):'';
+ const a=(yaw*180/Math.PI%360+360)%360;
+ $('#dial').setAttribute('transform','rotate('+(-a)+')');
+ $('#angle').textContent='Yaw '+a.toFixed(1)+'°  /  Pitch '+(mode===2?0:-pitch*180/Math.PI).toFixed(1)+'°';
  render();last=now;dirty=false;
  }
  requestAnimationFrame(frame)
