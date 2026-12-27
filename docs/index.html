@@ -5,7 +5,7 @@
 <title>Ego360-Bench · First-Person Video Understanding</title>
 <meta name="description" content="Explore the full field of view and try four examples from Ego360-Bench.">
 <link rel="icon" href="media/mark.png"><link rel="preload" href="media/manrope.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="site.css?v=3"><script defer src="sphere.js?v=3"></script><script defer src="challenge.js"></script>
+<link rel="stylesheet" href="site.css?v=4"><script defer src="sphere.js?v=4"></script><script defer src="challenge.js"></script>
 </head>
 <body id="top">
 <div class="sky"><canvas id="stars" aria-hidden="true"></canvas>
@@ -26,11 +26,11 @@
 <circle r="249" opacity=".31"/><circle r="242" opacity=".66" stroke-width="7" stroke-dasharray="1 5.335"/>
 <circle r="242" stroke-width="15" stroke-dasharray="1 62.355"/><circle r="226" opacity=".48" stroke-dasharray="110 48 10 5"/>
 <g id="dial"><path d="M-8 -249h16l-8 10z" fill="white"/><circle r="249" stroke-width="2" stroke-dasharray="55 336.13"/></g>
-<g transform="rotate(-24)"><ellipse rx="339" ry="102"/><ellipse rx="354" ry="109" opacity=".45"/><ellipse rx="329" ry="94" opacity=".6" stroke-dasharray="3 5"/></g>
+<g id="farRing" transform="rotate(-24)"><ellipse rx="339" ry="102"/><ellipse rx="354" ry="109" opacity=".45"/><ellipse rx="329" ry="94" opacity=".6" stroke-dasharray="3 5"/></g>
 </g></svg>
 <div class="world"><canvas id="pano" tabindex="0" aria-label="Panorama. Drag or use arrow keys to turn."></canvas></div>
 <svg class="orbit front" viewBox="0 0 640 520" fill="none" aria-hidden="true">
-<g transform="translate(320 260) rotate(-24)">
+<g id="nearRing" transform="translate(320 260) rotate(-24)">
 <path d="M-339 0a339 102 0 0 0 678 0" stroke="url(#ion)" stroke-width="2"/>
 <path d="M-354 0a354 109 0 0 0 708 0" stroke="url(#ion)" opacity=".65"/>
 <path d="M-329 0a329 94 0 0 0 658 0" stroke="white" stroke-dasharray="1 6" opacity=".7"/>

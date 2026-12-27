@@ -212,3 +212,8 @@ main{padding:26px 0 16px;align-content:center;gap:14px}
 @media(max-width:1140px){.modes button{padding:0 10px}}
 @media(max-width:480px){#viewer{max-width:100%}.modes button{padding:0 7px;font-size:12px}.controls>button{width:32px;height:32px}.controls{gap:3px}.hint{font-size:12px}}
 @media(max-width:359px){.modes button{padding:0 4px}.modes{padding:2px}}
+/* The front arc gradually comes into view at the lower limb. */
+#viewer:not(.flat) .world{box-shadow:-2px -2px 2px #b8edff,1px 1px 2px #98afff,-8px -9px 28px #429bffa1,7px 9px 36px #6640c773,0 23px 45px #000b}
+.front{mask-image:radial-gradient(circle closest-side,#0001 24%,#0003 63%,#0008 81%,black 89%)}
+.stage::before{content:"";position:absolute;width:68%;height:7%;bottom:1%;background:radial-gradient(ellipse,#010412db,transparent 69%);pointer-events:none}
+.flat .stage::before{display:none}
