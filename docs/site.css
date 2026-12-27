@@ -202,3 +202,13 @@ main{padding:26px 0 16px;align-content:center;gap:14px}
 }
 
 @media(prefers-reduced-motion:reduce){.front animateMotion{display:none}.front circle:last-child{display:none}}
+.world{width:71%;box-shadow:0 0 0 1px #dffbff,0 0 14px #5ba6ff,0 0 58px #3375ffa8;transition:width .58s,aspect-ratio .58s,border-radius .58s}
+.world::after{display:none}
+.front{mask-image:radial-gradient(circle closest-side,transparent 86%,black 88%)}
+.hint{text-align:center;font-size:13px;color:#b7cbe7;margin-top:10px}
+.flat .hint{visibility:hidden}
+.flat #bearing{bottom:9%}
+#viewer .controls{margin-top:10px}
+@media(max-width:1140px){.modes button{padding:0 10px}}
+@media(max-width:480px){#viewer{max-width:100%}.modes button{padding:0 7px;font-size:12px}.controls>button{width:32px;height:32px}.controls{gap:3px}.hint{font-size:12px}}
+@media(max-width:359px){.modes button{padding:0 4px}.modes{padding:2px}}
