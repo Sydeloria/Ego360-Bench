@@ -217,3 +217,27 @@ main{padding:26px 0 16px;align-content:center;gap:14px}
 .front{mask-image:radial-gradient(circle closest-side,#0001 24%,#0003 63%,#0008 81%,black 89%)}
 .stage::before{content:"";position:absolute;width:68%;height:7%;bottom:1%;background:radial-gradient(ellipse,#010412db,transparent 69%);pointer-events:none}
 .flat .stage::before{display:none}
+.intro #team{border:0;text-align:inherit;margin:20px 0 16px;max-width:96%;scroll-margin:16px}
+#team .authors,#team .aff{justify-content:flex-start;margin:0;gap:5px 13px}
+#team .authors{font-size:clamp(14px,1.03vw,17px);line-height:1.5}
+#team span{white-space:nowrap}
+#team details{margin-top:9px;font-size:13px;color:#bacbe5}
+#team summary{cursor:pointer;width:fit-content;font-weight:700}
+#team .aff{margin-top:9px;font-size:13px;color:#c9d7ee}
+#team .aff span{white-space:normal}
+.resources{display:flex;gap:9px;max-width:96%;margin:16px 0 20px}
+.resources :is(a,button){flex:1 1 0;min-width:0;max-width:112px;display:inline-flex;align-items:center;justify-content:center;gap:7px;height:42px;border-radius:24px;border:1px solid #475576;background:#23263b;color:white;font-size:15px;transition:background .2s,transform .2s}
+.resources svg{height:20px;width:20px}
+.resources :is(a,button):hover{background:#364369;transform:translateY(-2px)}
+.resources button{cursor:default;color:#cbd4e6}
+@media(max-width:950px){
+.intro #team,.resources{max-width:660px;margin:16px auto}
+.resources,#team .authors,#team .aff{justify-content:center}
+#team summary{margin:auto}
+}
+@media(max-width:520px){
+#team .authors{font-size:12.5px;gap:4px 10px}
+.resources{gap:5px}
+.resources :is(a,button){gap:4px;height:37px;font-size:12px}
+.resources svg{width:16px;height:16px}
+}

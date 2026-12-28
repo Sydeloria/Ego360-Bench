@@ -1,11 +1,24 @@
 <a href="https://sydeloria.github.io/Ego360-Bench/"><img src=".github/images/ego360.jpg" width="100%" alt="Ego360-Bench — From Tunnel Vision to All-Around First-Person Video Understanding"></a>
 
 <p align="center">
+  Yao Zhang<sup>1,2,8</sup> &nbsp; Shijie Lian<sup>3,2,8</sup> &nbsp; Bin Yu<sup>4,2,8</sup> &nbsp; Haishan Liu<sup>5,2,8</sup> &nbsp; Changti Wu<sup>6,2,8</sup> &nbsp; Hang Yuan<sup>2,8</sup> &nbsp; Xiaopeng Lin<sup>8</sup> &nbsp; Ruoqi Yang<sup>2,8</sup> &nbsp; Zubin Zheng<sup>8</sup> &nbsp; Haoyang Ge<sup>2,8</sup> &nbsp; Feiyang Xu<sup>8</sup> &nbsp; Ziyi Zhang<sup>8</sup> &nbsp; Kai Hu<sup>8</sup> &nbsp; Yichao Du<sup>8</sup> &nbsp; Zhirui Zhang<sup>8</sup> &nbsp; Zhaoyang Zeng<sup>8</sup> &nbsp; Jingdong Wang<sup>2,8</sup> &nbsp; Yu Wu<sup>1,†</sup> &nbsp; Kai Chen<sup>2,7,8,†</sup>
+</p>
+
+<p align="center">
+  <sub><sup>1</sup>Wuhan University · <sup>2</sup>Zhongguancun Academy · <sup>3</sup>Huazhong University of Science and Technology · <sup>4</sup>Harbin Institute of Technology · <sup>5</sup>Nanjing University · <sup>6</sup>East China Normal University · <sup>7</sup>Zhongguancun Institute of Artificial Intelligence · <sup>8</sup>DeepCybo · <sup>9</sup>SCUT</sub>
+</p>
+
+<p align="center">
+  <img src=".github/images/paper.svg" width="100" alt="Paper · Coming soon" title="Paper · Coming soon">
+  <a href="docs/" title="Website source"><img src=".github/images/code.svg" width="100" alt="Website source" title="Website source"></a>
+  <img src=".github/images/hf.svg" width="100" alt="Hugging Face · Coming soon" title="Hugging Face · Coming soon">
+  <img src=".github/images/x.svg" width="100" alt="X post · Coming soon" title="X post · Coming soon">
+</p>
+
+<p align="center">
   <a href="https://sydeloria.github.io/Ego360-Bench/#explore"><strong>Explore in 360°</strong></a>
   &nbsp; · &nbsp;
   <a href="https://sydeloria.github.io/Ego360-Bench/#challenge"><strong>Take the challenge</strong></a>
-  &nbsp; · &nbsp;
-  <a href="#research-team">Research team</a>
   &nbsp; · &nbsp;
   <a href="#run-locally">Run locally</a>
 </p>
@@ -32,16 +45,6 @@ Try four interactive examples. Each question reveals the answer and the visual e
 | **Activity** | How much of the fruit-washing task can you confirm from three moments? |
 
 **[Start the four-question challenge →](https://sydeloria.github.io/Ego360-Bench/#challenge)**
-
-## Research team
-
-<p align="center">
-  Yao Zhang<sup>1,2,8</sup> &nbsp; Shijie Lian<sup>3,2,8</sup> &nbsp; Bin Yu<sup>4,2,8</sup> &nbsp; Haishan Liu<sup>5,2,8</sup> &nbsp; Changti Wu<sup>6,2,8</sup> &nbsp; Hang Yuan<sup>2,8</sup> &nbsp; Xiaopeng Lin<sup>8</sup> &nbsp; Ruoqi Yang<sup>2,8</sup> &nbsp; Zubin Zheng<sup>8</sup> &nbsp; Haoyang Ge<sup>2,8</sup> &nbsp; Feiyang Xu<sup>8</sup> &nbsp; Ziyi Zhang<sup>8</sup> &nbsp; Kai Hu<sup>8</sup> &nbsp; Yichao Du<sup>8</sup> &nbsp; Zhirui Zhang<sup>8</sup> &nbsp; Zhaoyang Zeng<sup>8</sup> &nbsp; Jingdong Wang<sup>2,8</sup> &nbsp; Yu Wu<sup>1,†</sup> &nbsp; Kai Chen<sup>2,7,8,†</sup>
-</p>
-
-<p align="center">
-  <sub><sup>1</sup>Wuhan University · <sup>2</sup>Zhongguancun Academy · <sup>3</sup>Huazhong University of Science and Technology · <sup>4</sup>Harbin Institute of Technology · <sup>5</sup>Nanjing University · <sup>6</sup>East China Normal University · <sup>7</sup>Zhongguancun Institute of Artificial Intelligence · <sup>8</sup>DeepCybo · <sup>9</sup>SCUT</sub>
-</p>
 
 ## Run locally
 
