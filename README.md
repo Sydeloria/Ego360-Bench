@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <img src=".github/images/paper.svg" width="100" alt="Paper · Coming soon" title="Paper · Coming soon">
-  <a href="docs/" title="Website source"><img src=".github/images/code.svg" width="100" alt="Website source" title="Website source"></a>
-  <img src=".github/images/hf.svg" width="100" alt="Hugging Face · Coming soon" title="Hugging Face · Coming soon">
-  <img src=".github/images/x.svg" width="100" alt="X post · Coming soon" title="X post · Coming soon">
+  <img src=".github/images/paper-button.png" width="100" alt="Paper · Coming soon" title="Paper · Coming soon">
+  <a href="docs/" title="Website source"><img src=".github/images/code-button.png" width="100" alt="Website source" title="Website source"></a>
+  <img src=".github/images/hf-button.png" width="100" alt="Hugging Face · Coming soon" title="Hugging Face · Coming soon">
+  <img src=".github/images/x-button.png" width="100" alt="X post · Coming soon" title="X post · Coming soon">
 </p>
 
 <p align="center">
